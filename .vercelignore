@@ -1,0 +1,7 @@
+data/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.venv/
+*.pptx
+media/

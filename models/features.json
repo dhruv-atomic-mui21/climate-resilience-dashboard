@@ -1,0 +1,23 @@
+{
+  "features": [
+    "lat",
+    "lon",
+    "elevation_m",
+    "slope_deg",
+    "coast_dist_km",
+    "temp_c",
+    "precip_mm",
+    "drought_index",
+    "fire_weather_idx",
+    "population_density",
+    "infra_score",
+    "gdp_per_capita"
+  ],
+  "targets": [
+    "flood_risk",
+    "heat_risk",
+    "fire_risk",
+    "drought_risk",
+    "composite_risk"
+  ]
+}
